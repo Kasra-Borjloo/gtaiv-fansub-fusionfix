@@ -221,4 +221,4 @@ try {
     [IO.Directory]::Delete($state)
     throw
 }
-Write-Output 'FanSub and FusionFix load order configured. Start GTA IV from Steam.'
+Write-Output 'FanSub and FusionFix load order configured. Start GTA IV as usual.'

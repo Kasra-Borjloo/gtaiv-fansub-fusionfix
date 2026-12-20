@@ -8,12 +8,12 @@ A Windows compatibility patch for a local GTA IV Complete Edition installation t
 
 | Component | Tested version |
 | --- | --- |
-| GTA IV Complete Edition | Steam 1.2.0.59 |
+| GTA IV Complete Edition | 1.2.0.59 |
 | FusionFix | 5.1.3, build `0595712` |
 | Ultimate ASI Loader | 10.1.3, build `b0582c5` |
 | FanSub | GTA IV package 3.0.2 |
 
-The original installation was tested in the base game with DirectX 9. Both DLC text files were checked on disk. DLC gameplay and subtitle rendering have yet to be verified. Other versions of the game and mods are untested.
+Tested on Steam GTA IV Complete Edition 1.2.0.59 with DirectX 9. The installer checks the game version and mod files. Other storefronts are untested. Both DLC text files were checked on disk. DLC gameplay and subtitle rendering have yet to be verified. Other versions of the game and mods are untested.
 
 ## Install
 
@@ -31,7 +31,7 @@ $game = 'C:\Program Files (x86)\Steam\steamapps\common\Grand Theft Auto IV\GTAIV
 .\Fix.ps1 -GamePath $game -Action Install -ActivatedFanSub -ReadableMenus
 ```
 
-Start GTA IV from Steam. The base-game text uses FanSub's Persian translation. With `-ReadableMenus`, FusionFix's extra menu labels use its built-in English text so they display correctly with FanSub's font. Omit that switch for the load-order fix alone. The menu option changes only the installed FusionFix translation resource and invalidates the publisher signature on that local copy. The exact original is saved for restoration.
+Start GTA IV as usual. The base-game text uses FanSub's Persian translation. With `-ReadableMenus`, FusionFix's extra menu labels use its built-in English text so they display correctly with FanSub's font. Omit that switch for the load-order fix alone. The menu option changes only the installed FusionFix translation resource and invalidates the publisher signature on that local copy. The exact original is saved for restoration.
 
 The loader should already be the version shipped with the tested FusionFix build. Install and activate FanSub through its own installer. This repository distributes scripts and documentation. Game files, mod binaries, fonts, translations, and license keys come from their respective providers.
 
